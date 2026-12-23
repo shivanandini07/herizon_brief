@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pydantic-ai-slim[openai]
+openai
+sqlalchemy
+psycopg[binary]
+python-multipart
+pillow
+fpdf2
+python-docx
+pytest
+httpx
